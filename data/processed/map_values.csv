@@ -1,0 +1,9 @@
+iso3,name,peak_prev_pct,peak_prev_year,le_2001,le_2024,years_lost_1990_2001,regain_1990_status,regain_1990_year,provenance
+BWA,Botswana,25.9,2000,52.2,69.3,7.9,regained,2012,"Workbook sheets 1 and 2 (recomputed in src/geo317/metrics.py)"
+ZWE,Zimbabwe,29.6,1995,44.5,63.1,13.8,regained,2015,"LE: workbook sheet 1. Prevalence peak: transcribed from supplied Map1 PNG (World Bank API run); workbook has Zimbabwe prevalence only for 2007-2024"
+ZAF,South Africa,18.6,2016,57.2,66.3,5.8,regained,2014,"Transcribed from supplied Map1-3 PNGs (World Bank API run); not in workbook except 2007-2024 prevalence"
+NAM,Namibia,13.8,2002,51.95,67.5,9.4,regained,2017,"Transcribed from supplied PNGs. LE 2001 label reads 52.0 but the supplied map shades it 48-52, so the true value is <52; 51.95 is a disclosed placeholder (unrounded value unknown). Prevalence peak matches workbook sheet 2"
+ZMB,Zambia,14.0,1997,47.4,66.5,0.8,regained,2002,"Transcribed from supplied PNGs (World Bank API run); workbook has Zambia prevalence only 2007-2024"
+MOZ,Mozambique,12.9,2016,50.3,63.8,-5.9,never_below_1990,,"Transcribed from supplied PNGs; prevalence peak matches workbook sheet 2. Negative = life expectancy ROSE 1990-2001"
+SWZ,Eswatini,29.4,2014,46.3,64.3,14.8,regained,2022,"Transcribed from supplied PNGs; prevalence peak matches workbook sheet 2 (2007-2024 only)"
+LSO,Lesotho,24.9,2011,47.2,57.8,12.2,not_regained,,"Transcribed from supplied PNGs; prevalence peak matches workbook sheet 2"

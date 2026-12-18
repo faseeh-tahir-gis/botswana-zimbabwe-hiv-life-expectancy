@@ -1,0 +1,8 @@
+[project]
+name = "geo317-botswana-zimbabwe"
+version = "1.0.0"
+description = "Why did Botswana's life expectancy recover from HIV/AIDS faster than Zimbabwe's? Data pack, audit, charts and cartography."
+requires-python = ">=3.10"
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
